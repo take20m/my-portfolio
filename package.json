@@ -11,7 +11,8 @@
     "astro": "astro",
     "assets:favicon": "node scripts/make-favicon.mjs",
     "assets:og": "node scripts/make-og.mjs",
-    "assets": "npm run assets:favicon && npm run assets:og"
+    "assets": "npm run assets:favicon && npm run assets:og",
+    "optimize:images": "node scripts/optimize-images.mjs"
   },
   "dependencies": {
     "@astrojs/mdx": "^7.0.3",
